@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+/Data/151674/
+/Data/Breast_Cancer_Dataset/metadata.tsv
